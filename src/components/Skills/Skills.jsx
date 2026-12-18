@@ -5,6 +5,7 @@ import { motion, useInView } from "framer-motion";
 import { Flipper, Flipped } from "react-flip-toolkit";
 import {
   SiC,
+  SiCplusplus,
   SiPython,
   SiHtml5,
   SiCss,
@@ -42,6 +43,7 @@ import {
   SiPostgresql,
   SiLighthouse,
   SiSupabase,
+  SiAnaconda,
 } from "react-icons/si";
 import { FaJava, FaCode, FaPalette, FaLayerGroup, FaDatabase, FaCloud, FaTerminal, FaWrench, FaRobot, FaWandMagicSparkles, FaServer } from "react-icons/fa6";
 import { skillsData } from "@/data/skills";
@@ -49,6 +51,7 @@ import "./Skills.css";
 
 const iconMap = {
   SiC: SiC,
+  SiCplusplus: SiCplusplus,
   FaJava: FaJava,
   SiPython: SiPython,
   SiHtml5: SiHtml5,
@@ -95,6 +98,7 @@ const iconMap = {
   SiPostgresql: SiPostgresql,
   SiLighthouse: SiLighthouse,
   SiSupabase: SiSupabase,
+  SiAnaconda: SiAnaconda,
   FaTerminal: FaTerminal,
 };
 

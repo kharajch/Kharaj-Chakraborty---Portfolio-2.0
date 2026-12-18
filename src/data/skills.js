@@ -4,6 +4,7 @@ export const skillsData = [
     icon: "code",
     skills: [
       { name: "C", icon: "SiC" },
+      { name: "C++", icon: "SiCplusplus" },
       { name: "Java", icon: "FaJava" },
       { name: "Python", icon: "SiPython" },
     ],
@@ -108,6 +109,8 @@ export const skillsData = [
       { name: "n8n", icon: "SiN8N" },
       { name: "Hugging Face", icon: "SiHuggingface" },
       { name: "Openclaw", icon: "SiRobot" },
+      { name: "llama.cpp", icon: "FaTerminal" },
+      { name: "Anaconda", icon: "SiAnaconda" },
     ],
   },
   {
@@ -118,7 +121,10 @@ export const skillsData = [
       { name: "OpenAI Codex", icon: "SiOpenai" },
       { name: "Gemini Code Assist", icon: "SiGooglegemini" },
       { name: "GitHub Copilot", icon: "SiGithubcopilot" },
-      { name: "Antigravity CLI", icon: "FaTerminal" },
+      { name: "Antigravity", icon: "SiGoogle" },
+      { name: "Opencode", icon: "FaTerminal" },
+      { name: "Deepseek Harness", icon: "SiDeepseek" },
+      { name: "Qwen Coder", icon: "SiQwen" },
     ],
   },
 ];
